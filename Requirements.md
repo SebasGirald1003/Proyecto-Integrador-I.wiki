@@ -1,16 +1,16 @@
 S1: 
-  - Look for a book using only its name, its genre or its author.
-  - Look for a book to see if the library has it (But it doesn't say if it is rented or if it is available)
-  - See where to book is supposed to be in the library
+  - If the user looks for a book using a name, a genre or an author then the system shall display list of books that corresponds to the search.
+  - If the user looks for a book then the system shall show if the library has the book (it still doesn't say if the book is rented).
 
 S2:
-  - Authenticate the user
-  - Authenticate the admin
-  - Look for a book's availability ( if it's rented or not)
+  - If the user looks for a book then the system shall show the book's availability (if it's rented or not).
+  - If the user looks for a book then the system shall show the user where the book it should to be in the library.
 
 S3:
-  - Reserve a book if the user or admin has logged in
-  - 
+  - If the user looks for a book that isn't available, then the system shall say when the book is going to be available. 
+  - If the user has logged in then the user could reserve a book.
 
 S4:
-
+  - If the user has logged in as an admin, then the user could add or remove books from the system.
+  - If the user has logged in as an admin, then the user could add or remove users from the system.
+  - After the user makes a reservation, the system should display a list of books that have common points with the book reserved
