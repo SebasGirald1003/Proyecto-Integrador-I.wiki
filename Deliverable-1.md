@@ -164,8 +164,8 @@ Functions:
 
 **FR01:** The system must provide the librarian with the ability to register as administrator using information such as user and email.  allow librarians to register as administrators.
 **FR02:** .
-**FR03:** The system must  (Library administrators must be able to log into their accounts with a username and password).
-**FR04:** A password recovery mechanism must be provided in case of forgetfulness.
+**FR03:** The system must log into as user or admin using information such as username and password.(Library administrators must be able to log into their accounts with a username and password).
+**FR04:** If the user or admin forgets their username or password then the system must provide them with the ability to recovery as administrator or user. (A password recovery mechanism must be provided in case of forgetfulness).
 **FR05:** Library administrators must be able to add new books to the system, including information such as title, author, description, and availability.
 **FR06:** Administrators should be allowed to edit information about existing books.
 **FR07:** Administrators should have the ability to remove books from the system if necessary.
