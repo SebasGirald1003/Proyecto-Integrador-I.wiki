@@ -103,6 +103,63 @@ c) The problems that need to be addressed with the software include the need to 
 
 d) The SRS should explicitly state whether or not special packaging instructions for the code and media are considered part of the requirements. In this case, as the software development is targeted towards environments with limitations, such as institutions using paper-based systems and possibly relying on a school database, no special packaging instructions will be required to meet security, export, or initial loading requirements. However, any relevant instructions for software installation and deployment, including integration with any database, will be provided as needed.
 
-3. 
+3. 1. 1. 
+a) Name of item: Log in.
+b) Description of purpose: Allows the user to enter the home page.
+c) Source of input or destination of output: User inputs through the website interface are sent to the database to verify credentials. 
+d) Valid range, accuracy, and/or tolerance:The valid range includes the username and password used to register. Accuracy is ensured through user input validation.
+e) Units of measure:N/A
+f) Timing: User input occurs in real-time.
+g) Relationships to other inputs/outputs: Look up the user name and password in the database.
+h) Screen formats/organization: Organized as a form with fields for user name and password.
+i) Window formats/organization: Displayed within the website's interface.
+j) Data formats: Form fields for text input (user name, password).
+k) Command formats: Submit button triggers the log in process.
+l) Endmessages: Confirmation message displayed upon successful log in.
+
+3. 1. 2. 
+a) Name of item: Home Page.
+b) Description of purpose: The home of our website and allow the user to explore the library's catalog.
+c) Source of input or destination of output: User entries through the website interface are sent to the database to search for the book of interest. 
+d) Valid range, accuracy, and/or tolerance:The valid range includes title, author, and another book details. Accuracy is ensured through user input validation.
+e) Units of measure:N/A
+f) Timing: User input occurs in real-time.
+g) Relationships to other inputs/outputs: Look up the book details in the database.
+h) Screen formats/organization: Organized as a form with fields for search the books.
+i) Window formats/organization: Displayed within the website's interface.
+j) Data formats: Form fields for text input (book details).
+k) Command formats: Submit button triggers the search process.
+l) Endmessages: Confirmation message displayed upon successful search.
+
+3. 1. 3.
+a) Name of item: Book Reservation Form
+b) Description of purpose: This form allows users to reserve books that are currently unavailable in the library's inventory.
+c) Source of input or destination of output: Input from users through the website's interface. Output is stored in the database and displayed to librarians for book management.
+d) Valid range, accuracy, and/or tolerance: Valid range includes book titles available in the library's catalog. Accuracy is ensured through user input validation.
+e) Units of measure: N/A
+f) Timing: User input occurs in real-time.
+g) Relationships to other inputs/outputs: Relates to the database of available books and user account information.
+h) Screen formats/organization: Organized as a form with fields for book title, user details, and reservation date.
+i) Window formats/organization: Displayed within the website's interface.
+j) Data formats: Form fields for text input (book title, user details) and date input for reservation date.
+k) Command formats: Submit button triggers the reservation process.
+l) End messages: Confirmation message displayed upon successful reservation.
+
+3. 1. 4.
+a) Name of item: User Data.
+b) Description of purpose: This site allows users to know their credentials and the books they have reserved.
+c) Source of input or destination of output: The user's data is displayed from the database.
+d) Valid range, accuracy, and/or tolerance: Valid range includes the data provided by the user and the reservation information from the database.
+e) Units of measure: N/A
+f) Timing: User input occurs in real-time.
+g) Relationships to other inputs/outputs: Relates to the database of reservation of books and user account information.
+h) Screen formats/organization: Organized as a data table.
+i) Window formats/organization: Displayed within the website's interface.
+j) Data formats: First the user's information, then the reservation information.
+k) Command formats: N/A.
+l) End messages: N/A.
+
+
+
 
 
