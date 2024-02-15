@@ -167,22 +167,39 @@ Functions:
 **FR02:** .
 
 **FR03:** The system must log into as user or admin using information such as username and password.(Library administrators must be able to log into their accounts with a username and password).
+
 **FR04:** If the user or admin forgets their username or password then the system must provide them with the ability to recovery as administrator or user. (A password recovery mechanism must be provided in case of forgetfulness).
+
 **FR05:** The system must provide the librarian with the ability to add new books as administrator using information such as title, author, description and availability. (Library administrators must be able to add new books to the system, including information such as title, author, description and availability).
+
 **FR06:** The system must provide the librarian with the ability to edit information book as administrator.  (Administrators should be allowed to edit information about existing books).
+
 **FR07:** Administrators should have the ability to remove books from the system if necessary.
+
 **FR08:** Users must be able to search for books by title.
+
 **FR09:** Search results should display detailed information about the found books, including their availability.
+
 **FR10:** Registered users must be able to log into their accounts with their username and password.
+
 **FR11:** Registered users should be able to request the loan of available books.
+
 **FR12:** The system must saved a record of borrowed books and associated loan information, such as the due date.
+
 **FR13:** The system must update the availability status of the returned book.
+
 **FR14:** Notifications should be provided to users for delays.
+
 **FR15:** Administrators must be able to register, edit, or delete users from the system.
+
 **FR16:** The user can view their history of rented books.
+
 **FR17:** The user must be able to cancel a reservation if not yet rented.
+
 **FR18:** If the user has not rented the book 24 hours after a reservation, the reservation is canceled.
+
 **FR19:** The user must be able to modify their personal information.
+
 **FR20:** The user must be able to notify if the book is damaged. 
 
 3. 3. 1.
