@@ -204,7 +204,24 @@ Concurrency: The software should support a minimum of 1000 concurrent connection
 Data Processing Speed: The system should process and analyze incoming data streams of up to 1 GB per hour without exceeding 80% CPU utilization.
 3. 4. 5.
 Scalability: The system must be able to scale horizontally to accommodate an increase in the number of terminals and concurrent users by at least 20% without requiring significant infrastructure changes.
- 
+
+3. 5. 1.
+The database should store information about books, including title, author, genre, number of pages, ISBN, and availability.
+It should also contain information about library members, including name, e-mail address, ID number, and membership status.
+3. 5. 2.
+Access to the database should be allowed for both library staff and registered members, with different levels of access privileges depending on the user's role. Users should be able to search and reserve available books through a user-friendly interface.
+3. 5. 3.
+The database should model the relationships between the main entities such as books, authors, library members, and loans.
+For example, a book may have multiple copies, each with an associated availability status.
+3. 5. 4.
+Integrity constraints should be established to ensure that stored data is accurate and consistent. For example, ensure that the ISBN of a book is unique.Restrictions can also be set to maintain data consistency, such as not allowing a library member to have more than one book on loan at the same time.
+3. 5. 5.
+The database must comply with relevant data retention regulations, which could include retaining loan and return records for a minimum period of time.In addition, data retention policies may be established to remove obsolete or inactive records after a certain period of time to keep the database clean and efficient.
+3. 6. 1.
+The system must incorporate elements of the library management system already established by the library, such as an online catalog or an existing lending system. This limits the design options since the new system must be compatible and complementary to the existing system.
+3. 6. 2.
+The system design must comply with data protection regulations. This could limit design options in terms of data storage and management, imposing specific restrictions on how user data is handled and protected.
+4. https://youtu.be/v8q115fBrXI
 
 
 
