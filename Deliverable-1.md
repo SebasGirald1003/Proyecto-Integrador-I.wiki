@@ -159,6 +159,30 @@ j) Data formats: First the user's information, then the reservation information.
 k) Command formats: N/A.
 l) End messages: N/A.
 
+3. 2. 
+Functions:
+
+The system must allow librarians to register as administrators.
+Information such as name and email must be collected from the library.
+Library administrators must be able to log into their accounts with a username and password.
+A password recovery mechanism must be provided in case of forgetfulness.
+Library administrators must be able to add new books to the system, including information such as title, author, description, and availability.
+Administrators should be allowed to edit information about existing books.
+Administrators should have the ability to remove books from the system if necessary.
+Users must be able to search for books by title.
+Search results should display detailed information about the found books, including their availability.
+Registered users must be able to log into their accounts with their username and password.
+Registered users should be able to request the loan of available books.
+The system must maintain a record of borrowed books and associated loan information, such as the due date.
+The system must update the availability status of the returned book.
+Notifications should be provided to users for delays.
+Administrators must be able to register, edit, or delete users from the system.
+The user can view their history of rented books.
+The user must be able to cancel a reservation if not yet rented.
+If the user has not rented the book 24 hours after a reservation, the reservation is canceled.
+The user must be able to modify their personal information.
+The user must be able to notify if the book is damaged. 
+
 3. 3. 1.
 The system should enable users to learn its primary functions within a reasonable timeframe, such as completing basic proficiency within less than 30 minutes of direct interaction or under one hour of formal training.
 3. 3. 2. 
