@@ -186,21 +186,21 @@ Functions:
 
 **FR12:** The system must saved a record of borrowed books and associated loan information, such as the due date.
 
-**FR13:**  (The system must update the availability status of the returned book).
+**FR13:** The system must provide the librarian with the ability to see the availability status of the returned book as admin. (The system must update the availability status of the returned book).
 
-**FR14:** Notifications should be provided to users for delays.
+**FR14:** The system must provide the librarian with the ability to notify of overdue books as admin. (Notifications should be provided to users for delays).
 
-**FR15:** Administrators must be able to register, edit, or delete users from the system.
+**FR15:** The system must provide the librarian with the ability to register, edit and delete users as admin. (Administrators must be able to register, edit, or delete users from the system).
 
-**FR16:** The user can view their history of rented books.
+**FR16:** The system must provide the user with the ability to see history of rented books as user. (The user can view their history of rented books).
 
-**FR17:** The user must be able to cancel a reservation if not yet rented.
+**FR17:** If not yet rented then the system must provide the user with the ability to cancel a reservation as user. (The user must be able to cancel a reservation if not yet rented).
 
-**FR18:** If the user has not rented the book 24 hours after a reservation, the reservation is canceled.
+**FR18:** If the user has not rented the book 24 hours after a reservation then the system must cancel the reservation as user. (If the user has not rented the book 24 hours after a reservation, the reservation is canceled).
 
-**FR19:** The user must be able to modify their personal information.
+**FR19:** The system must provide the user with the ability to modify their personal information as user. (The user must be able to modify their personal information).
 
-**FR20:** The user must be able to notify if the book is damaged. 
+**FR20:** If the book is damaged then the system must provide the user with the ability to report the damage as user. (The user must be able to notify if the book is damaged). 
 
 3. 3. 1.
 The system should enable users to learn its primary functions within a reasonable timeframe, such as completing basic proficiency within less than 30 minutes of direct interaction or under one hour of formal training.
