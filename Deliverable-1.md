@@ -159,6 +159,29 @@ j) Data formats: First the user's information, then the reservation information.
 k) Command formats: N/A.
 l) End messages: N/A.
 
+3. 3. 1.
+The system should enable users to learn its primary functions within a reasonable timeframe, such as completing basic proficiency within less than 30 minutes of direct interaction or under one hour of formal training.
+3. 3. 2. 
+Users ought to complete routine tasks promptly. For instance, conducting a booking process should take less than 3 minutes, or locating relevant information should require no more than 2 minutes.
+3. 3. 3.
+The system should aim to minimize user errors, ensuring that less than 5% of user actions result in significant errors requiring intervention for correction.
+3. 3. 4.
+Users should effortlessly remember how to execute fundamental tasks and access vital functions without relying on manuals or external assistance. For instance, recalling the login process even after a week of inactivity.
+3. 3. 5. 
+User satisfaction: The system should strive to ensure a positive user experience, quantifiable through satisfaction surveys or qualitative assessments.
+
+3. 4. 1.
+The system must respond to user input within 500 milliseconds under normal load conditions.
+3. 4. 2.
+Throughput: The system should be able to process a minimum of 1000 transactions per minute during peak load conditions.
+3. 4. 3.
+Concurrency: The software should support a minimum of 1000 concurrent connections/users without experiencing performance degradation.
+3. 4. 4.
+Data Processing Speed: The system should process and analyze incoming data streams of up to 1 GB per hour without exceeding 80% CPU utilization.
+3. 4. 5.
+Scalability: The system must be able to scale horizontally to accommodate an increase in the number of terminals and concurrent users by at least 20% without requiring significant infrastructure changes.
+ 
+
 
 
 
