@@ -63,16 +63,46 @@ c) Interfaces to Other Applications: The software may require integration with e
 
 d) Parallel Operation: The software may need to support parallel operation with other systems or processes, requiring synchronization and coordination to avoid conflicts and ensure consistent performance.
 
-e) Audit Functions: The software may be required to include audit functions to track user actions, system activities, and data modifications for compliance, security, and accountability purposes.
+e) Audit functions: Given that our website is currently very basic with only a login system in place for security, extensive audit functions may not be implemented at this stage. However, as our website evolves and potentially handles sensitive data or grows in complexity, we will reassess the need for audit functions to track user actions, system activities, and data modifications for compliance, security, and accountability purposes.
 
 f) Control Functions: The software may need to incorporate control functions to manage access permissions, enforce security policies, and regulate system behavior in accordance with organizational requirements.
 
 g) Signal Handshake Protocols: The software may need to support specific signal handshake protocols for reliable communication and data transfer, such as XON-XOFF or ACK-NACK protocols.
 
-h) Quality Requirements: The software must meet specified quality requirements, including reliability, performance, usability, and maintainability standards, to ensure customer satisfaction and regulatory compliance.
+h) Quality Requirements: The software must meet specified quality requirements, including reliability, performance, usability, and maintainability standards, to ensure customer satisfaction and regulatory compliance. That includes real time information about the books.
 
-i) Criticality of the Application: The criticality of the software application, in terms of its impact on business operations, safety, or security, will influence design decisions, testing strategies, and risk mitigation measures.
+i) Criticality of the Application: The importance of the software application, particularly its impact on business operations, safety, and security, will guide how we design, test, and manage risks associated with it.
 
-j) Safety and Security Considerations: The software must address safety and security considerations to protect against unauthorized access, data breaches, and system vulnerabilities, ensuring the confidentiality, integrity, and availability of information.
+j) Safety and Security Considerations: The software must address safety and security considerations to protect against unauthorized access.
 
-k) Physical/Mental Considerations: The software should consider physical and mental factors that may affect user interaction, such as accessibility for individuals with disabilities, ergonomic design principles, and usability guidelines.
+k) Physical/Mental Considerations: The software should consider physical and mental factors that may affect user interaction, such as making the text bigger or using bright colors for the buttons. 
+
+1. 4. 
+Acronyms and abbreviations:
+Acknowledge-Negative Acknowledge (ACK-NACK): A protocol used in communication to confirm successful receipt (ACK) or indicate failure to receive (NACK) a data packet.
+Hypertext Transfer Protocol (HTTP): A protocol used for transmitting hypermedia documents, such as HTML files, over the Internet.
+Library Management System (LMS): Software designed to help libraries manage their resources, including books, patrons, and transactions.
+Transmission Control Protocol/Internet Protocol (TCP/IP): A set of communication protocols used to interconnect network devices on the Internet.
+XON-XOFF: A flow control protocol used in serial communication to control the flow of data between the sender and receiver by using special control characters.
+
+Technical concepts used in the SRS document.
+Flow Control Protocol: A protocol used to control the flow of data between communicating devices or systems to prevent data loss or overflow.
+Interoperability: The ability of different systems or software applications to exchange and use information seamlessly.
+Signal Handshake Protocols: Protocols used to manage the exchange of signals or messages between communicating devices to ensure reliable communication and data transfer.
+Quality Requirements: Specifications or criteria that define the desired quality attributes of a software system, such as reliability, performance, usability, and maintainability.
+Criticality of the Application: The importance or significance of a software application in terms of its impact on business operations, safety, or security.
+
+
+2. References
+
+a) In the context of a library management system, a sample input format could be when a user selects a specific book they wish to reserve or borrow. The system expects to receive this input in order to process it and carry out the corresponding action, whether it's reserving the book or initiating the borrowing process. On the other hand, a sample output format would be when the system provides the user with relevant information regarding the reservation or borrowing of the selected book. This could include details such as the due date for the reservation or borrowing, the availability status of the book, or any other pertinent information. This output from the system helps the user understand the status of their request and make informed decisions on how to proceed.
+
+b) As supporting or background information for the SRS, it's worth mentioning that a team member experienced firsthand the challenges of using a paper-based library system during their high school years. This antiquated system often resulted in lengthy processes, making it difficult for students to borrow books efficiently, especially during short breaks between classes. Additionally, it's notable that some schools may lack the infrastructure or funding to implement a digital solution, further exacerbating the issue. This context underscores the necessity and potential impact of developing a modern library management system to address these challenges and improve accessibility to library resources for all users.
+
+c) The problems that need to be addressed with the software include the need to create a system for institutions still reliant on paper-based methods. However, it's essential to develop a user-friendly system considering the potential limitations in these environments. These limitations may include underpowered computers or staff members who are not proficient with technology. Therefore, the software must be intuitive and easy to use to ensure effective adoption and utilization, even in resource-constrained settings.
+
+d) The SRS should explicitly state whether or not special packaging instructions for the code and media are considered part of the requirements. In this case, as the software development is targeted towards environments with limitations, such as institutions using paper-based systems and possibly relying on a school database, no special packaging instructions will be required to meet security, export, or initial loading requirements. However, any relevant instructions for software installation and deployment, including integration with any database, will be provided as needed.
+
+3. 
+
+
