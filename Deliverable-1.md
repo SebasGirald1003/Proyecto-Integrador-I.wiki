@@ -162,7 +162,7 @@ l) End messages: N/A.
 3. 2. 
 Functions:
 
-**FR01:** The system must provide the librarian with the ability to register as administrator using information such as user and email.  allow librarians to register as administrators.
+**FR01:** The system must provide the librarian with the ability to register as administrator using information such as username and password.  (allow librarians to register as administrators).
 
 **FR02:** .
 
@@ -180,13 +180,13 @@ Functions:
 
 **FR09:** The system must provide the user with the ability to show the book's information as user using the searcher. (Search results should display detailed information about the found books, including their availability).
 
-**FR10:** Registered users must be able to log into their accounts with their username and password.
+**FR10:** .
 
-**FR11:** Registered users should be able to request the loan of available books.
+**FR11:** The system must provide the user with the ability to request the loan of available book as user. (Registered users should be able to request the loan of available books).
 
 **FR12:** The system must saved a record of borrowed books and associated loan information, such as the due date.
 
-**FR13:** The system must update the availability status of the returned book.
+**FR13:**  (The system must update the availability status of the returned book).
 
 **FR14:** Notifications should be provided to users for delays.
 
