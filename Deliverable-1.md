@@ -1,5 +1,6 @@
-1. Introduction:
-1. 1. This website is being developed for the libraries that still store all their information in books. Although it is less common nowadays, in some public schools or public libraries from smaller cities or with less money they still don't have a software for that purpose.
+# 1. Introduction:
+## 1. 1. Purpose
+This website is being developed for the libraries that still store all their information in books. Although it is less common nowadays, in some public schools or public libraries from smaller cities or with less money they still don't have a software for that purpose.
 
 1. 2. The Library Management System (LMS) will also include features for managing book reservations and rentals. When a user logs in, they will have the ability to reserve a book if it's currently unavailable. Additionally, the system will keep track of rental durations, displaying the return date for each rented book. This functionality aims to streamline the process of borrowing books, providing users with real-time information on book availability and rental status. By allowing users to check the availability of books online, the system reduces unnecessary trips to the library, enhancing efficiency for both users and library staff. Overall, the software's objective is to improve the user experience by making it easier and quicker to access and borrow library materials.
 
