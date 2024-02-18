@@ -170,7 +170,7 @@ l) End messages: N/A.
 
 **FR01:** The system must provide the librarian with the ability to register as administrator using information such as username and password.
 
-**FR02:** .
+**FR02:** The system must provide the librarian with the ability to categorize books into different genres or subjects as administrator for easier browsing and organization.
 
 **FR03:** The system must provide the library administrator with the ability to log into as admin using information such as username and password.
 
@@ -186,7 +186,7 @@ l) End messages: N/A.
 
 **FR09:** The system must provide the user with the ability to show the book's information as user using the searcher.
 
-**FR10:** .
+**FR10:** The system must provide the user with the ability to rate and leave reviews for the books as user.
 
 **FR11:** The system must provide the user with the ability to request the loan of available book as user.
 
