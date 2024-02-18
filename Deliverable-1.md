@@ -168,45 +168,45 @@ l) End messages: N/A.
 
 ## 3. 2. Functions:
 
-**FR01:** The system must provide the librarian with the ability to register as administrator using information such as username and password.  (allow librarians to register as administrators).
+**FR01:** The system must provide the librarian with the ability to register as administrator using information such as username and password.
 
 **FR02:** .
 
-**FR03:** The system must log into as user or admin using information such as username and password.(Library administrators must be able to log into their accounts with a username and password).
+**FR03:** The system must provide the library administrator with the ability to log into as admin using information such as username and password.
 
-**FR04:** If the user or admin forgets their username or password then the system must provide them with the ability to recovery as administrator or user. (A password recovery mechanism must be provided in case of forgetfulness).
+**FR04:** If the user or admin forgets their username or password then the system must provide them with the ability to recovery as administrator or user.
 
-**FR05:** The system must provide the librarian with the ability to add new books as administrator using information such as title, author, description and availability. (Library administrators must be able to add new books to the system, including information such as title, author, description and availability).
+**FR05:** The system must provide the librarian with the ability to add new books as administrator using information such as title, author, description and availability.
 
-**FR06:** The system must provide the librarian with the ability to edit book's information as administrator.  (Administrators should be allowed to edit information about existing books).
+**FR06:** The system must provide the librarian with the ability to edit book's information as administrator.
 
-**FR07:** The system must provide the librarian with the ability to remove book as administrator. (Administrators should have the ability to remove books from the system if necessary).
+**FR07:** The system must provide the librarian with the ability to remove book as administrator.
 
-**FR08:** The system must provide the user with the ability to search book as user using book's title. (Users must be able to search for books by title).
+**FR08:** The system must provide the user with the ability to search book as user using book's title.
 
-**FR09:** The system must provide the user with the ability to show the book's information as user using the searcher. (Search results should display detailed information about the found books, including their availability).
+**FR09:** The system must provide the user with the ability to show the book's information as user using the searcher.
 
 **FR10:** .
 
-**FR11:** The system must provide the user with the ability to request the loan of available book as user. (Registered users should be able to request the loan of available books).
+**FR11:** The system must provide the user with the ability to request the loan of available book as user.
 
 **FR12:** The system must saved a record of borrowed books and associated loan information, such as the due date.
 
-**FR13:** The system must provide the librarian with the ability to see the availability status of the returned book as admin. (The system must update the availability status of the returned book).
+**FR13:** The system must provide the librarian with the ability to see the availability status of the returned book as admin.
 
-**FR14:** The system must provide the librarian with the ability to notify of overdue books as admin. (Notifications should be provided to users for delays).
+**FR14:** The system must provide the librarian with the ability to notify of overdue books as admin.
 
-**FR15:** The system must provide the librarian with the ability to register, edit and delete users as admin. (Administrators must be able to register, edit, or delete users from the system).
+**FR15:** The system must provide the librarian with the ability to register, edit and delete users as admin.
 
-**FR16:** The system must provide the user with the ability to see history of rented books as user. (The user can view their history of rented books).
+**FR16:** The system must provide the user with the ability to see history of rented books as user.
 
-**FR17:** If not yet rented then the system must provide the user with the ability to cancel a reservation as user. (The user must be able to cancel a reservation if not yet rented).
+**FR17:** If not yet rented then the system must provide the user with the ability to cancel a reservation as user.
 
-**FR18:** If the user has not rented the book 24 hours after a reservation then the system must cancel the reservation as user. (If the user has not rented the book 24 hours after a reservation, the reservation is canceled).
+**FR18:** If the user has not rented the book 24 hours after a reservation then the system must cancel the reservation as user.
 
-**FR19:** The system must provide the user with the ability to modify their personal information as user. (The user must be able to modify their personal information).
+**FR19:** The system must provide the user with the ability to modify their personal information as user.
 
-**FR20:** If the book is damaged then the system must provide the user with the ability to report the damage as user. (The user must be able to notify if the book is damaged). 
+**FR20:** If the book is damaged then the system must provide the user with the ability to report the damage as user.
 
 ## 3. 3. Usabilty Requirements
 The system should enable users to learn its primary functions within a reasonable timeframe, such as completing basic proficiency within less than 30 minutes of direct interaction or under one hour of formal training.
