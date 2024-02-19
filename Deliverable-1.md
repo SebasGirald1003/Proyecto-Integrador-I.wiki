@@ -190,7 +190,7 @@ l) End messages: N/A.
 
 **FR11:** The system must provide the user with the ability to request the loan of available book as user.
 
-**FR12:** The system must saved a record of borrowed books and associated loan information, such as the due date.
+**FR12:** The system must provide the user with the ability to see information about Bibliatica as user.
 
 **FR13:** The system must provide the librarian with the ability to see the availability status of the returned book as admin.
 
