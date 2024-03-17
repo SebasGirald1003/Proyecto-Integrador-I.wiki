@@ -11,5 +11,21 @@
 ![image](https://github.com/SebasGirald1003/Proyecto-Integrador-I/assets/155177418/c4ed08db-b524-461d-982b-ebf742ed028c)
 ### 2. 1. 2. Mobile
 ![image](https://github.com/SebasGirald1003/Proyecto-Integrador-I/assets/155177418/e426ced6-ab5a-4ea7-a794-25b582827954)
+## 2. 2. Book description
+### 2. 2. 1. PC
+![image](https://github.com/SebasGirald1003/Proyecto-Integrador-I/assets/155177418/f96d7a1d-46a8-4cc4-8c48-65f254c8e819)
+### 2. 2. 1. Mobile
+![image](https://github.com/SebasGirald1003/Proyecto-Integrador-I/assets/155177418/4baf9fed-587a-4402-9511-ed6ec415e570)
+## 2. 3. Add Book
+### 2. 3. 1. PC
+![image](https://github.com/SebasGirald1003/Proyecto-Integrador-I/assets/155177418/acc888e7-5694-449b-adf7-ca0935ceeffe)
+### 2. 3. 2. Mobile
+![image](https://github.com/SebasGirald1003/Proyecto-Integrador-I/assets/155177418/e562c6e4-35a1-4a0c-9348-2ffb4bf494a5)
+## 2. 4. About Page
+### 2. 4. 1. PC
+![image](https://github.com/SebasGirald1003/Proyecto-Integrador-I/assets/155177418/c7c5aa61-1515-4f3b-a1d0-8747580b8926)
+### 2. 4. 2. Mobile
+![image](https://github.com/SebasGirald1003/Proyecto-Integrador-I/assets/155177418/2c3b6191-638d-4ba2-a761-58cc19d59afe)
+
 
 
