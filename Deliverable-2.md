@@ -29,6 +29,7 @@
 # 3. Repository
 Link: https://github.com/SebasGirald1003/Proyecto-Integrador-I.git
 # 4. Video
-Link: 
+Link: https://youtu.be/_soI2ZZGoUE
+
 
 
