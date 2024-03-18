@@ -30,6 +30,8 @@
 Link: https://github.com/SebasGirald1003/Proyecto-Integrador-I.git
 # 4. Video
 Link: https://youtu.be/_soI2ZZGoUE
+# 5 Project management 
+This sprint, we did a great job implementing the requirements, we had a good communication and helped each other. We will continue our weekly meetings since that is what helped us with our communication. We should start adding more books to our library, using an online database could save us a lot of time. We should stop delaying the creation of the LogIn feature, we thought that we didn't need it yet, but now we realize it's essential.
 
 
 
