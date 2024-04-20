@@ -5,3 +5,11 @@
 Improvements:
 Classes Rating and Review were added to the BD SQLite module.
 
+## 1. 3. Data Model
+![DataModel drawio](https://github.com/SebasGirald1003/Proyecto-Integrador-I/assets/155177418/9ff1d4ee-3eb9-45d4-8aff-735def566125)
+
+Improvements:
+- Class Rating was added to the Data Model.
+- The attributes description, publisher, real_available, real_availability, reserved_by and sum_ratings were added to the Book class.
+- The attributes date_received and date_delivery were deleted from the Book class.
+
