@@ -17,6 +17,7 @@ Improvements:
 
 # 2. Corporate Image
 ![image](https://github.com/SebasGirald1003/Proyecto-Integrador-I/assets/155177418/1fa54810-f3ce-4742-b77d-1e0bb0ed146b)
+![image](https://github.com/SebasGirald1003/Proyecto-Integrador-I/assets/155177418/606bf13f-2838-4b61-9001-f1b6d0db606c)
 
 # 3. Repository
 Link: https://github.com/SebasGirald1003/Proyecto-Integrador-I.git
