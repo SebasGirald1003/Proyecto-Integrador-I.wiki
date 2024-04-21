@@ -5,6 +5,8 @@
 Improvements:
 Classes Rating and Review were added to the BD SQLite module.
 
+## 1. 2. Component Diagram
+
 ## 1. 3. Data Model
 ![DataModel drawio](https://github.com/SebasGirald1003/Proyecto-Integrador-I/assets/155177418/9ff1d4ee-3eb9-45d4-8aff-735def566125)
 
