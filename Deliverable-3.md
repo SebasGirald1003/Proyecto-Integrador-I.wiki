@@ -15,3 +15,7 @@ Improvements:
 - The attributes description, publisher, real_available, real_availability, reserved_by and sum_ratings were added to the Book class.
 - The attributes date_received and date_delivery were deleted from the Book class.
 
+# 2. Corporate Image
+![image](https://github.com/SebasGirald1003/Proyecto-Integrador-I/assets/155177418/1fa54810-f3ce-4742-b77d-1e0bb0ed146b)
+
+
