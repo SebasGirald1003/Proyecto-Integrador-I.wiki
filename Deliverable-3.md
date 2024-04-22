@@ -27,3 +27,4 @@ Link:
 
 # 5. Project Management
 
+In this sprint, we successfully implemented the requirements, maintained effective communication, and supported each other. We will continue our weekly meetings, as they have been crucial for enhancing our communication. We should consider expanding our library by using an online database, which could save us a lot of time. Furthermore, we also need to stop postponing the creation of the Login feature; we initially thought it wasn't necessary, but now we realize it's essential.
