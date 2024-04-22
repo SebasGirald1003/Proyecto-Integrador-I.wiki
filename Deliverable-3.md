@@ -24,7 +24,7 @@ Improvements:
 Link: https://github.com/SebasGirald1003/Proyecto-Integrador-I.git
 
 # 4. Video
-Link:
+Link: https://youtu.be/8sGX5o7WJMg?feature=shared
 
 # 5. Project Management
 
