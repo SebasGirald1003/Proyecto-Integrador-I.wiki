@@ -51,7 +51,8 @@ Link: https://github.com/SebasGirald1003/Proyecto-Integrador-I.git
 # 7. Video
 Link: 
 
-# 8. Project management
+# 8. Retrospective
+During this sprint, we had a great communication, that helped us a lot, we were more efficient. We managed our time better this time, we completed our tasks early in the sprint, so we could use the final part of the sprint to make sure everything was alright and to make some small modifications to make the project more complete. 
 
 
 
