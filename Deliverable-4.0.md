@@ -2,12 +2,10 @@
 
 | Requirement Identifier | Requirement | Developed (Y/N) |
 |--------------|--------------|--------------|
-| FR01 | The system must provide the librarian with the ability to register as administrator using information such as username and password.
- | Y |
+| FR01 | The system must provide the librarian with the ability to register as administrator using information such as username and password. | Y |
 | FR02 | The system must provide the librarian with the ability to categorize books into different genres or subjects as administrator for easier browsing and organization. | Y |
 | FR03 | The system must provide the user with the ability to sort by descending and ascending books as user. | Y |
-| FR04 | If the user or admin forgets their username or password, then the system must provide them with the ability to recovery as administrator or user.
- | Y |
+| FR04 | If the user or admin forgets their username or password, then the system must provide them with the ability to recovery as administrator or user. | Y |
 | FR05 | The system must provide the librarian with the ability to add new books as administrator using information such as title, author, description and availability. | Y |
 | FR06 | The system must provide the librarian with the ability to edit the book's information as administrator. | Y |
 | FR07 | The system must provide the librarian with the ability to remove book as administrator. | Y |
