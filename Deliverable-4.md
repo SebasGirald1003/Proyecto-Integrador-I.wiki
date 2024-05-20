@@ -44,6 +44,7 @@
 
 
 # 5. Future work
+For the future, we could make our website available in other languages. We could also make sure that the "reserve" button is more visible. We would like if our website could store more than just books, it could rent board games, video games, movies, etc. It would be awesome if our website came with some default books, considering some of our clients will be schools library, it could have some common math books already in the database, so it is easier for the admin, and he doesn't have to log all the books. In the future, our website will have customizable themes and styles.
 
 # 6. Repository
 Link: https://github.com/SebasGirald1003/Proyecto-Integrador-I.git
