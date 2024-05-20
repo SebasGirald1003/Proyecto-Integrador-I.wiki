@@ -34,6 +34,7 @@
 
 ## 3. 3. Data Model
 ![DataModelfinal](https://github.com/SebasGirald1003/Proyecto-Integrador-I/assets/155177418/46f18274-515c-4789-91c2-4decd9546038)
+![diagrama de componentes](https://github.com/SebasGirald1003/Proyecto-Integrador-I/assets/116695100/a5b48799-ff88-49f9-ba20-701672c11534)
 
 # 4. Usability analysis
 
