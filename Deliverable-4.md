@@ -26,6 +26,8 @@
 | FR22 | The system must provide the librarian with the ability to delete users as admin. | Y |
 
 # 2. Infographic
+![BIBLIATICA](https://github.com/SebasGirald1003/Proyecto-Integrador-I/assets/155177418/7356d54b-e587-4555-a9fd-9633211b9810)
+
 
 # 3. System design
 ## 3. 1. Deployment View
